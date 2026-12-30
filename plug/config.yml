@@ -1,0 +1,4 @@
+# Where Java players download how the endermen look (oddenders-java.zip). Empty: they see the game's own endermen.
+# This is the file from the same release as the plugin. If you host your own, it must be exactly the one the plugin was built with. "local" only works for someone playing on the same computer as the server.
+# After changing it, type: enders pack
+java-pack-url: "https://github.com/nufegiyq/odd-endermen/releases/download/v0.5.2-beta/oddenders-java.zip"

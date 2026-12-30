@@ -1,0 +1,14 @@
+name: OddEndermen
+version: 0.5.2
+main: enders.EndersPlugin
+api-version: '26.3'
+softdepend: [Geyser-Spigot]
+description: 'Three new endermen for Java and Bedrock players: the Slender One, the Folded One and the Unraveled One'
+commands:
+  enders:
+    description: Bring one of the new endermen
+    usage: /enders [come [slender|folded|unraveled] [who] | crowd 1-30 [slender|folded|unraveled] [who] | show [slender|folded|unraveled] | stare | blink | block [name] | jump | stay | walk | remove | pack]
+    permission: oddenders.admin
+permissions:
+  oddenders.admin:
+    default: op
